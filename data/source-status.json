@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-03T21:52:17.878398Z",
+  "generated_at": "2026-12-05T03:54:26.989662Z",
   "sites": [
     {
       "site_id": "official_ai",
       "site_name": "Official AI Updates",
       "ok": true,
-      "item_count": 278,
-      "duration_ms": 3730,
+      "item_count": 274,
+      "duration_ms": 3560,
       "error": null
     },
     {
       "site_id": "curated_media",
       "site_name": "Curated Media",
       "ok": true,
-      "item_count": 34,
-      "duration_ms": 12183,
+      "item_count": 32,
+      "duration_ms": 12370,
       "error": null
     },
     {
@@ -22,15 +22,15 @@
       "site_name": "AI Breakfast",
       "ok": true,
       "item_count": 9,
-      "duration_ms": 373,
+      "duration_ms": 290,
       "error": null
     },
     {
       "site_id": "followbuilders",
       "site_name": "Follow Builders",
       "ok": true,
-      "item_count": 27,
-      "duration_ms": 193,
+      "item_count": 33,
+      "duration_ms": 316,
       "error": null
     },
     {
@@ -38,7 +38,7 @@
       "site_name": "TechURLs",
       "ok": true,
       "item_count": 405,
-      "duration_ms": 352,
+      "duration_ms": 422,
       "error": null
     },
     {
@@ -46,7 +46,7 @@
       "site_name": "Buzzing",
       "ok": true,
       "item_count": 50,
-      "duration_ms": 593,
+      "duration_ms": 415,
       "error": null
     },
     {
@@ -54,7 +54,7 @@
       "site_name": "Info Flow",
       "ok": false,
       "item_count": 0,
-      "duration_ms": 180900,
+      "duration_ms": 180783,
       "error": "HTTPSConnectionPool(host='iris.findtruman.io', port=443): Max retries exceeded with url: /web/info_flow (Caused by ResponseError('too many 502 error responses'))"
     },
     {
@@ -62,15 +62,15 @@
       "site_name": "BestBlogs",
       "ok": true,
       "item_count": 1,
-      "duration_ms": 626,
+      "duration_ms": 542,
       "error": null
     },
     {
       "site_id": "zeli",
       "site_name": "Zeli",
       "ok": true,
-      "item_count": 63,
-      "duration_ms": 650,
+      "item_count": 68,
+      "duration_ms": 753,
       "error": null
     },
     {
@@ -78,7 +78,7 @@
       "site_name": "Hacker News",
       "ok": true,
       "item_count": 2,
-      "duration_ms": 6261,
+      "duration_ms": 5354,
       "error": null
     },
     {
@@ -86,7 +86,7 @@
       "site_name": "AI HubToday",
       "ok": true,
       "item_count": 43,
-      "duration_ms": 709,
+      "duration_ms": 784,
       "error": null
     },
     {
@@ -94,7 +94,7 @@
       "site_name": "AIbase",
       "ok": true,
       "item_count": 20,
-      "duration_ms": 1553,
+      "duration_ms": 1002,
       "error": null
     },
     {
@@ -102,23 +102,23 @@
       "site_name": "AI HOT",
       "ok": false,
       "item_count": 0,
-      "duration_ms": 2688,
+      "duration_ms": 6381,
       "error": "410 Client Error: Gone for url: https://aihot.news/api/public/items?mode=selected&take=100"
     },
     {
       "site_id": "newsnow",
       "site_name": "NewsNow",
       "ok": true,
-      "item_count": 126,
-      "duration_ms": 2283,
+      "item_count": 121,
+      "duration_ms": 1949,
       "error": null
     },
     {
       "site_id": "waytoagi",
       "site_name": "WaytoAGI",
       "ok": true,
-      "item_count": 6,
-      "duration_ms": 7060,
+      "item_count": 7,
+      "duration_ms": 10512,
       "error": null
     },
     {
@@ -127,7 +127,7 @@
       "ok": true,
       "partial_failures": 1,
       "item_count": 2852,
-      "duration_ms": 4409,
+      "duration_ms": 5353,
       "error": "1 feeds failed",
       "feed_count": 10,
       "effective_feed_count": 10,
@@ -144,9 +144,9 @@
   ],
   "zero_item_sites": [],
   "empty_advanced_sources": [],
-  "fetched_raw_items": 3916,
-  "items_before_topic_filter": 574,
-  "items_in_24h": 205,
+  "fetched_raw_items": 3917,
+  "items_before_topic_filter": 540,
+  "items_in_24h": 208,
   "rss_opml": {
     "enabled": true,
     "path": "configured",
@@ -167,8 +167,8 @@
         "feed_url": "https://feeds.bbci.co.uk/news/rss.xml",
         "effective_feed_url": "https://feeds.bbci.co.uk/news/rss.xml",
         "ok": true,
-        "item_count": 32,
-        "duration_ms": 259,
+        "item_count": 28,
+        "duration_ms": 509,
         "error": null,
         "skipped": false,
         "skip_reason": null,
@@ -183,7 +183,7 @@
         "effective_feed_url": "https://www.energy-storage.news/feed/",
         "ok": true,
         "item_count": 300,
-        "duration_ms": 389,
+        "duration_ms": 1131,
         "error": null,
         "skipped": false,
         "skip_reason": null,
@@ -198,7 +198,7 @@
         "effective_feed_url": "https://blog.google/technology/ai/rss/",
         "ok": true,
         "item_count": 20,
-        "duration_ms": 306,
+        "duration_ms": 150,
         "error": null,
         "skipped": false,
         "skip_reason": null,
@@ -213,7 +213,7 @@
         "effective_feed_url": "https://deepmind.google/blog/rss.xml",
         "ok": true,
         "item_count": 100,
-        "duration_ms": 725,
+        "duration_ms": 852,
         "error": null,
         "skipped": false,
         "skip_reason": null,
@@ -227,8 +227,8 @@
         "feed_url": "https://huggingface.co/blog/feed.xml",
         "effective_feed_url": "https://huggingface.co/blog/feed.xml",
         "ok": true,
-        "item_count": 926,
-        "duration_ms": 729,
+        "item_count": 928,
+        "duration_ms": 799,
         "error": null,
         "skipped": false,
         "skip_reason": null,
@@ -243,7 +243,7 @@
         "effective_feed_url": "https://news.microsoft.com/source/topics/ai/feed/",
         "ok": true,
         "item_count": 10,
-        "duration_ms": 67,
+        "duration_ms": 130,
         "error": null,
         "skipped": false,
         "skip_reason": null,
@@ -258,7 +258,7 @@
         "effective_feed_url": "https://feeds.npr.org/1001/rss.xml",
         "ok": true,
         "item_count": 10,
-        "duration_ms": 83,
+        "duration_ms": 171,
         "error": null,
         "skipped": false,
         "skip_reason": null,
@@ -272,8 +272,8 @@
         "feed_url": "https://openai.com/news/rss.xml",
         "effective_feed_url": "https://openai.com/news/rss.xml",
         "ok": true,
-        "item_count": 1444,
-        "duration_ms": 1381,
+        "item_count": 1446,
+        "duration_ms": 951,
         "error": null,
         "skipped": false,
         "skip_reason": null,
@@ -288,7 +288,7 @@
         "effective_feed_url": "https://www.pv-magazine.com/feed/",
         "ok": true,
         "item_count": 10,
-        "duration_ms": 455,
+        "duration_ms": 580,
         "error": null,
         "skipped": false,
         "skip_reason": null,
@@ -303,7 +303,7 @@
         "effective_feed_url": "https://www.theguardian.com/world/rss",
         "ok": false,
         "item_count": 0,
-        "duration_ms": 15,
+        "duration_ms": 80,
         "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
         "skipped": false,
         "skip_reason": null,
@@ -334,7 +334,7 @@
     "effective_result_cap": 20,
     "estimated_max_cost_usd_per_run": 0.1,
     "run_utc_hour": 0,
-    "generated_date_utc": "2026-12-03",
+    "generated_date_utc": "2026-12-05",
     "disabled_reason": "no_bearer_token"
   },
   "socialdata": {
@@ -359,7 +359,7 @@
     "run_utc_minute_max": 10,
     "last_run_at": "2026-07-25T22:11:01.222511Z",
     "last_success_at": "2026-07-25T22:11:01.222511Z",
-    "generated_date_utc": "2026-12-03",
+    "generated_date_utc": "2026-12-05",
     "disabled_reason": "no_api_key"
   },
   "tikhub": {
@@ -384,7 +384,7 @@
     "run_utc_minute_max": 10,
     "last_run_at": "2026-07-25T14:02:16.759306Z",
     "last_success_at": "2026-07-25T14:02:16.759306Z",
-    "generated_date_utc": "2026-12-03",
+    "generated_date_utc": "2026-12-05",
     "disabled_reason": "no_api_key"
   }
 }
