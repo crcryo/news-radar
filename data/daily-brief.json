@@ -1,257 +1,91 @@
 {
-  "generated_at": "2026-12-10T10:53:32.642554Z",
+  "generated_at": "2026-12-12T12:00:16.121548Z",
   "window_hours": 24,
-  "total_items": 20,
+  "total_items": 17,
   "items": [
     {
-      "story_id": "story_c16cef9f93e2",
-      "title": "QVAC TranscribePsy2：从手机到 GPU 更准确的多语言语音识别 / QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
-      "url": "https://huggingface.co/blog/qvac/transcribepsy2",
-      "primary_url": "https://huggingface.co/blog/qvac/transcribepsy2",
-      "source": "Hugging Face Blog",
+      "story_id": "story_41b75e512765",
+      "title": "Introducing GPT‑6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "primary_url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "source": "OpenAI News",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "771640b1d89c03168d8c9fe39d275fcd364db34d",
-          "title": "QVAC TranscribePsy2：从手机到 GPU 更准确的多语言语音识别 / QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
-          "title_zh": "QVAC TranscribePsy2：从手机到 GPU 更准确的多语言语音识别",
-          "title_en": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
-          "title_original": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+          "id": "62f743a9ec6e6b51214a877a4b6fb3b4cdbd1d50",
+          "title": "Introducing GPT‑6.3 Astra",
+          "title_zh": null,
+          "title_en": "Introducing GPT‑6.3 Astra",
+          "title_original": "Introducing GPT‑6.3 Astra",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://huggingface.co/blog/qvac/transcribepsy2",
-          "source": "Hugging Face Blog",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+          "source": "OpenAI News",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-10T09:18:08Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Hugging Face Blog"
-      ],
-      "items": [
-        {
-          "id": "771640b1d89c03168d8c9fe39d275fcd364db34d",
-          "title": "QVAC TranscribePsy2：从手机到 GPU 更准确的多语言语音识别 / QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
-          "title_zh": "QVAC TranscribePsy2：从手机到 GPU 更准确的多语言语音识别",
-          "title_en": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
-          "title_original": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://huggingface.co/blog/qvac/transcribepsy2",
-          "source": "Hugging Face Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-10T09:18:08Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8619,
-      "importance": 0.8619,
-      "importance_score": 0.8619,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.98,
-        "recency": 0.9773,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-10T09:18:08Z",
-      "latest_at": "2026-12-10T09:18:08Z",
-      "primary_item": {
-        "id": "771640b1d89c03168d8c9fe39d275fcd364db34d",
-        "title": "QVAC TranscribePsy2：从手机到 GPU 更准确的多语言语音识别 / QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
-        "title_zh": "QVAC TranscribePsy2：从手机到 GPU 更准确的多语言语音识别",
-        "title_en": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
-        "title_original": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://huggingface.co/blog/qvac/transcribepsy2",
-        "source": "Hugging Face Blog",
-        "source_name": "Official AI Updates"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-10T10:57:24.238346Z"
-      }
-    },
-    {
-      "story_id": "story_4e8fd881b536",
-      "title": "在 GitHub Copilot 应用程序中处理 Word、Excel 和 PowerPoint 文件 / Work with Word, Excel and PowerPoint files in the GitHub Copilot app",
-      "url": "https://blog.github.com/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app",
-      "primary_url": "https://blog.github.com/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app",
-      "source": "GitHub Changelog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "562e4fe0b3014d5e37c98b71fd24a007ac59fcfd",
-          "title": "在 GitHub Copilot 应用程序中处理 Word、Excel 和 PowerPoint 文件 / Work with Word, Excel and PowerPoint files in the GitHub Copilot app",
-          "title_zh": "在 GitHub Copilot 应用程序中处理 Word、Excel 和 PowerPoint 文件",
-          "title_en": "Work with Word, Excel and PowerPoint files in the GitHub Copilot app",
-          "title_original": "Work with Word, Excel and PowerPoint files in the GitHub Copilot app",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-10T06:51:01Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "GitHub Changelog"
-      ],
-      "items": [
-        {
-          "id": "562e4fe0b3014d5e37c98b71fd24a007ac59fcfd",
-          "title": "在 GitHub Copilot 应用程序中处理 Word、Excel 和 PowerPoint 文件 / Work with Word, Excel and PowerPoint files in the GitHub Copilot app",
-          "title_zh": "在 GitHub Copilot 应用程序中处理 Word、Excel 和 PowerPoint 文件",
-          "title_en": "Work with Word, Excel and PowerPoint files in the GitHub Copilot app",
-          "title_original": "Work with Word, Excel and PowerPoint files in the GitHub Copilot app",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-10T06:51:01Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8418,
-      "importance": 0.8418,
-      "importance_score": 0.8418,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.91,
-        "recency": 0.9433,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-10T06:51:01Z",
-      "latest_at": "2026-12-10T06:51:01Z",
-      "primary_item": {
-        "id": "562e4fe0b3014d5e37c98b71fd24a007ac59fcfd",
-        "title": "在 GitHub Copilot 应用程序中处理 Word、Excel 和 PowerPoint 文件 / Work with Word, Excel and PowerPoint files in the GitHub Copilot app",
-        "title_zh": "在 GitHub Copilot 应用程序中处理 Word、Excel 和 PowerPoint 文件",
-        "title_en": "Work with Word, Excel and PowerPoint files in the GitHub Copilot app",
-        "title_original": "Work with Word, Excel and PowerPoint files in the GitHub Copilot app",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://blog.github.com/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app",
-        "source": "GitHub Changelog",
-        "source_name": "Official AI Updates"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-10T10:57:24.238346Z"
-      }
-    },
-    {
-      "story_id": "story_385024218f7b",
-      "title": "在符合条件的编码代理商中试用您的 Google AI Ultra 计划 / Try your Google AI Ultra plan in eligible coding agents",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents",
-      "primary_url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents",
-      "source": "Google AI Blog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "c5a2effc8340ba79d7cd327ac0d0c499a669039e",
-          "title": "在符合条件的编码代理商中试用您的 Google AI Ultra 计划 / Try your Google AI Ultra plan in eligible coding agents",
-          "title_zh": "在符合条件的编码代理商中试用您的 Google AI Ultra 计划",
-          "title_en": "Try your Google AI Ultra plan in eligible coding agents",
-          "title_original": "Try your Google AI Ultra plan in eligible coding agents",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents",
-          "source": "Google AI Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-09T22:30:00Z"
+          "published_at": "2026-12-11T19:00:00Z"
         },
         {
-          "id": "2f5cf1ec3b09a5d0d0517638e2492e7336518f12",
-          "title": "符合条件的编码代理中的 Google AI Ultra 计划 / Google AI Ultra plan in eligible coding agents",
-          "title_zh": "符合条件的编码代理中的 Google AI Ultra 计划",
-          "title_en": "Google AI Ultra plan in eligible coding agents",
-          "title_original": "Google AI Ultra plan in eligible coding agents",
+          "id": "2378bf9bc27c5ee501363fc3b6fb6cb09320a12d",
+          "title": "GPT-6.3 Astra",
+          "title_zh": null,
+          "title_en": "GPT-6.3 Astra",
+          "title_original": "GPT-6.3 Astra",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra",
           "source": "Hacker News · 24h最热",
           "source_name": "Zeli",
           "site_id": "zeli",
-          "published_at": "2026-12-09T22:38:06Z"
+          "published_at": "2026-12-11T18:57:48Z"
         }
       ],
       "source_count": 2,
       "source_names": [
-        "Google AI Blog",
-        "Hacker News · 24h最热"
+        "Hacker News · 24h最热",
+        "OpenAI News"
       ],
       "items": [
         {
-          "id": "c5a2effc8340ba79d7cd327ac0d0c499a669039e",
-          "title": "在符合条件的编码代理商中试用您的 Google AI Ultra 计划 / Try your Google AI Ultra plan in eligible coding agents",
-          "title_zh": "在符合条件的编码代理商中试用您的 Google AI Ultra 计划",
-          "title_en": "Try your Google AI Ultra plan in eligible coding agents",
-          "title_original": "Try your Google AI Ultra plan in eligible coding agents",
+          "id": "62f743a9ec6e6b51214a877a4b6fb3b4cdbd1d50",
+          "title": "Introducing GPT‑6.3 Astra",
+          "title_zh": null,
+          "title_en": "Introducing GPT‑6.3 Astra",
+          "title_original": "Introducing GPT‑6.3 Astra",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents",
-          "source": "Google AI Blog",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+          "source": "OpenAI News",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-09T22:30:00Z"
+          "published_at": "2026-12-11T19:00:00Z"
         },
         {
-          "id": "2f5cf1ec3b09a5d0d0517638e2492e7336518f12",
-          "title": "符合条件的编码代理中的 Google AI Ultra 计划 / Google AI Ultra plan in eligible coding agents",
-          "title_zh": "符合条件的编码代理中的 Google AI Ultra 计划",
-          "title_en": "Google AI Ultra plan in eligible coding agents",
-          "title_original": "Google AI Ultra plan in eligible coding agents",
+          "id": "2378bf9bc27c5ee501363fc3b6fb6cb09320a12d",
+          "title": "GPT-6.3 Astra",
+          "title_zh": null,
+          "title_en": "GPT-6.3 Astra",
+          "title_original": "GPT-6.3 Astra",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra",
           "source": "Hacker News · 24h最热",
           "source_name": "Zeli",
           "site_id": "zeli",
-          "published_at": "2026-12-09T22:38:06Z"
+          "published_at": "2026-12-11T18:57:48Z"
         }
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.8395,
-      "importance": 0.8395,
-      "importance_score": 0.8395,
+      "score": 0.8458,
+      "importance": 0.8458,
+      "importance_score": 0.8458,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
-        "ai_relevance": 0.87,
-        "recency": 0.8361,
+        "ai_relevance": 0.95,
+        "recency": 0.7823,
         "story_heat": 0.25
       },
       "category": "official",
@@ -261,183 +95,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-09T22:30:00Z",
-      "latest_at": "2026-12-09T22:38:06Z",
+      "earliest_at": "2026-12-11T18:57:48Z",
+      "latest_at": "2026-12-11T19:00:00Z",
       "primary_item": {
-        "id": "c5a2effc8340ba79d7cd327ac0d0c499a669039e",
-        "title": "在符合条件的编码代理商中试用您的 Google AI Ultra 计划 / Try your Google AI Ultra plan in eligible coding agents",
-        "title_zh": "在符合条件的编码代理商中试用您的 Google AI Ultra 计划",
-        "title_en": "Try your Google AI Ultra plan in eligible coding agents",
-        "title_original": "Try your Google AI Ultra plan in eligible coding agents",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents",
-        "source": "Google AI Blog",
-        "source_name": "Official AI Updates"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-10T10:57:24.238346Z"
-      }
-    },
-    {
-      "story_id": "story_76efe2af63bd",
-      "title": "GitHub 可用性报告：2026 年 11 月 / GitHub availability report: November 2026",
-      "url": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026",
-      "primary_url": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026",
-      "source": "GitHub AI & ML",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "7720242dbb147b8d3125e856760144263bff1b2f",
-          "title": "GitHub 可用性报告：2026 年 11 月 / GitHub availability report: November 2026",
-          "title_zh": "GitHub 可用性报告：2026 年 11 月",
-          "title_en": "GitHub availability report: November 2026",
-          "title_original": "GitHub availability report: November 2026",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026",
-          "source": "GitHub AI & ML",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-10T01:36:41Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "GitHub AI & ML"
-      ],
-      "items": [
-        {
-          "id": "7720242dbb147b8d3125e856760144263bff1b2f",
-          "title": "GitHub 可用性报告：2026 年 11 月 / GitHub availability report: November 2026",
-          "title_zh": "GitHub 可用性报告：2026 年 11 月",
-          "title_en": "GitHub availability report: November 2026",
-          "title_original": "GitHub availability report: November 2026",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026",
-          "source": "GitHub AI & ML",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-10T01:36:41Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8214,
-      "importance": 0.8214,
-      "importance_score": 0.8214,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.87,
-        "recency": 0.8746,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-10T01:36:41Z",
-      "latest_at": "2026-12-10T01:36:41Z",
-      "primary_item": {
-        "id": "7720242dbb147b8d3125e856760144263bff1b2f",
-        "title": "GitHub 可用性报告：2026 年 11 月 / GitHub availability report: November 2026",
-        "title_zh": "GitHub 可用性报告：2026 年 11 月",
-        "title_en": "GitHub availability report: November 2026",
-        "title_original": "GitHub availability report: November 2026",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026",
-        "source": "GitHub AI & ML",
-        "source_name": "Official AI Updates"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-10T10:57:24.238346Z"
-      }
-    },
-    {
-      "story_id": "story_546526d906a3",
-      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
-      "primary_url": "https://openai.com/index/violence-interventions-in-chatgpt",
-      "source": "OpenAI News",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "c0f868442f93f600afe651a0b5d5f0186b6023b5",
-          "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-          "title_zh": null,
-          "title_en": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-          "title_original": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://openai.com/index/violence-interventions-in-chatgpt",
-          "source": "OpenAI News",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-09T18:00:00Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "OpenAI News"
-      ],
-      "items": [
-        {
-          "id": "c0f868442f93f600afe651a0b5d5f0186b6023b5",
-          "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-          "title_zh": null,
-          "title_en": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-          "title_original": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://openai.com/index/violence-interventions-in-chatgpt",
-          "source": "OpenAI News",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-09T18:00:00Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.813,
-      "importance": 0.813,
-      "importance_score": 0.813,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.91,
-        "recency": 0.7835,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-09T18:00:00Z",
-      "latest_at": "2026-12-09T18:00:00Z",
-      "primary_item": {
-        "id": "c0f868442f93f600afe651a0b5d5f0186b6023b5",
-        "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+        "id": "62f743a9ec6e6b51214a877a4b6fb3b4cdbd1d50",
+        "title": "Introducing GPT‑6.3 Astra",
         "title_zh": null,
-        "title_en": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-        "title_original": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+        "title_en": "Introducing GPT‑6.3 Astra",
+        "title_original": "Introducing GPT‑6.3 Astra",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+        "url": "https://openai.com/index/introducing-gpt-6-3-astra",
         "source": "OpenAI News",
         "source_name": "Official AI Updates"
       },
@@ -445,113 +113,30 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-10T10:57:24.238346Z"
+        "scored_at": "2026-12-12T12:04:21.426459Z"
       }
     },
     {
-      "story_id": "story_59b8c8d3ebb1",
-      "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
-      "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
-      "primary_url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
-      "source": "Hugging Face Blog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "f9aaec3d88441c3f5157bea7d9683babd8ff46b6",
-          "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
-          "title_zh": null,
-          "title_en": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
-          "title_original": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
-          "source": "Hugging Face Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-09T19:14:53Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Hugging Face Blog"
-      ],
-      "items": [
-        {
-          "id": "f9aaec3d88441c3f5157bea7d9683babd8ff46b6",
-          "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
-          "title_zh": null,
-          "title_en": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
-          "title_original": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
-          "source": "Hugging Face Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-09T19:14:53Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8236,
-      "importance": 0.8236,
-      "importance_score": 0.8236,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.95,
-        "recency": 0.7978,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-09T19:14:53Z",
-      "latest_at": "2026-12-09T19:14:53Z",
-      "primary_item": {
-        "id": "f9aaec3d88441c3f5157bea7d9683babd8ff46b6",
-        "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
-        "title_zh": null,
-        "title_en": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
-        "title_original": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
-        "source": "Hugging Face Blog",
-        "source_name": "Official AI Updates"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-10T10:57:24.238346Z"
-      }
-    },
-    {
-      "story_id": "story_b4b9f476f807",
-      "title": "GitHub Copilot 代码审查的严重性过滤器 / Severity filters for GitHub Copilot code review",
-      "url": "https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga",
-      "primary_url": "https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga",
+      "story_id": "story_626c961bc7d6",
+      "title": "GPT-6.3 Astra in GitHub Copilot",
+      "url": "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot",
+      "primary_url": "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot",
       "source": "GitHub Changelog",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "0f0043d808f5f7701cc7715166a624cc16e35edd",
-          "title": "GitHub Copilot 代码审查的严重性过滤器 / Severity filters for GitHub Copilot code review",
-          "title_zh": "GitHub Copilot 代码审查的严重性过滤器",
-          "title_en": "Severity filters for GitHub Copilot code review",
-          "title_original": "Severity filters for GitHub Copilot code review",
+          "id": "85eab8d6401d98a7a366bbc13cff1e76e5f0ecb3",
+          "title": "GPT-6.3 Astra in GitHub Copilot",
+          "title_zh": null,
+          "title_en": "GPT-6.3 Astra in GitHub Copilot",
+          "title_original": "GPT-6.3 Astra in GitHub Copilot",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga",
+          "url": "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot",
           "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-09T22:36:10Z"
+          "published_at": "2026-12-12T00:36:06Z"
         }
       ],
       "source_count": 1,
@@ -560,31 +145,31 @@
       ],
       "items": [
         {
-          "id": "0f0043d808f5f7701cc7715166a624cc16e35edd",
-          "title": "GitHub Copilot 代码审查的严重性过滤器 / Severity filters for GitHub Copilot code review",
-          "title_zh": "GitHub Copilot 代码审查的严重性过滤器",
-          "title_en": "Severity filters for GitHub Copilot code review",
-          "title_original": "Severity filters for GitHub Copilot code review",
+          "id": "85eab8d6401d98a7a366bbc13cff1e76e5f0ecb3",
+          "title": "GPT-6.3 Astra in GitHub Copilot",
+          "title_zh": null,
+          "title_en": "GPT-6.3 Astra in GitHub Copilot",
+          "title_original": "GPT-6.3 Astra in GitHub Copilot",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga",
+          "url": "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot",
           "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-09T22:36:10Z"
+          "published_at": "2026-12-12T00:36:06Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8227,
-      "importance": 0.8227,
-      "importance_score": 0.8227,
+      "score": 0.8327,
+      "importance": 0.8327,
+      "importance_score": 0.8327,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
-        "ai_relevance": 0.91,
-        "recency": 0.8374,
+        "ai_relevance": 0.95,
+        "recency": 0.8482,
         "story_heat": 0.0
       },
       "category": "official",
@@ -593,17 +178,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-09T22:36:10Z",
-      "latest_at": "2026-12-09T22:36:10Z",
+      "earliest_at": "2026-12-12T00:36:06Z",
+      "latest_at": "2026-12-12T00:36:06Z",
       "primary_item": {
-        "id": "0f0043d808f5f7701cc7715166a624cc16e35edd",
-        "title": "GitHub Copilot 代码审查的严重性过滤器 / Severity filters for GitHub Copilot code review",
-        "title_zh": "GitHub Copilot 代码审查的严重性过滤器",
-        "title_en": "Severity filters for GitHub Copilot code review",
-        "title_original": "Severity filters for GitHub Copilot code review",
+        "id": "85eab8d6401d98a7a366bbc13cff1e76e5f0ecb3",
+        "title": "GPT-6.3 Astra in GitHub Copilot",
+        "title_zh": null,
+        "title_en": "GPT-6.3 Astra in GitHub Copilot",
+        "title_original": "GPT-6.3 Astra in GitHub Copilot",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga",
+        "url": "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot",
         "source": "GitHub Changelog",
         "source_name": "Official AI Updates"
       },
@@ -611,63 +196,146 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-10T10:57:24.238346Z"
+        "scored_at": "2026-12-12T12:04:21.426459Z"
       }
     },
     {
-      "story_id": "story_ad172e4f17dc",
-      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
-      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
-      "primary_url": "https://openai.com/index/mazda-openai-automotive-design-astra",
-      "source": "OpenAI News",
+      "story_id": "story_47abc8c770c9",
+      "title": "Easing power grid congestion",
+      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion",
+      "primary_url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion",
+      "source": "Google DeepMind",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "d909dc99c1305744d93065247bc48d1f75ee69e0",
-          "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+          "id": "937ae7273650b3616fb4adc277990bfb63219cbb",
+          "title": "Easing power grid congestion",
           "title_zh": null,
-          "title_en": "How Mazda and OpenAI are rethinking automotive design with Astra",
-          "title_original": "How Mazda and OpenAI are rethinking automotive design with Astra",
+          "title_en": "Easing power grid congestion",
+          "title_original": "Easing power grid congestion",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
-          "source": "OpenAI News",
+          "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion",
+          "source": "Google DeepMind",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-09T16:00:00Z"
+          "published_at": "2026-12-11T14:59:34Z"
         }
       ],
       "source_count": 1,
       "source_names": [
-        "OpenAI News"
+        "Google DeepMind"
       ],
       "items": [
         {
-          "id": "d909dc99c1305744d93065247bc48d1f75ee69e0",
-          "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+          "id": "937ae7273650b3616fb4adc277990bfb63219cbb",
+          "title": "Easing power grid congestion",
           "title_zh": null,
-          "title_en": "How Mazda and OpenAI are rethinking automotive design with Astra",
-          "title_original": "How Mazda and OpenAI are rethinking automotive design with Astra",
+          "title_en": "Easing power grid congestion",
+          "title_original": "Easing power grid congestion",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
-          "source": "OpenAI News",
+          "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion",
+          "source": "Google DeepMind",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-09T16:00:00Z"
+          "published_at": "2026-12-11T14:59:34Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.809,
-      "importance": 0.809,
-      "importance_score": 0.809,
+      "score": 0.7969,
+      "importance": 0.7969,
+      "importance_score": 0.7969,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.87,
+        "recency": 0.7383,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-11T14:59:34Z",
+      "latest_at": "2026-12-11T14:59:34Z",
+      "primary_item": {
+        "id": "937ae7273650b3616fb4adc277990bfb63219cbb",
+        "title": "Easing power grid congestion",
+        "title_zh": null,
+        "title_en": "Easing power grid congestion",
+        "title_original": "Easing power grid congestion",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion",
+        "source": "Google DeepMind",
+        "source_name": "Official AI Updates"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-12T12:04:21.426459Z"
+      }
+    },
+    {
+      "story_id": "story_53456d036290",
+      "title": "GitHub Copilot 使用情况报告的改进 / Improvements to GitHub Copilot usage reporting",
+      "url": "https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga",
+      "primary_url": "https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga",
+      "source": "GitHub Changelog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "69fa178938e34606202a1cf72611229e5f5a6146",
+          "title": "GitHub Copilot 使用情况报告的改进 / Improvements to GitHub Copilot usage reporting",
+          "title_zh": "GitHub Copilot 使用情况报告的改进",
+          "title_en": "Improvements to GitHub Copilot usage reporting",
+          "title_original": "Improvements to GitHub Copilot usage reporting",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-12T00:11:13Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "GitHub Changelog"
+      ],
+      "items": [
+        {
+          "id": "69fa178938e34606202a1cf72611229e5f5a6146",
+          "title": "GitHub Copilot 使用情况报告的改进 / Improvements to GitHub Copilot usage reporting",
+          "title_zh": "GitHub Copilot 使用情况报告的改进",
+          "title_en": "Improvements to GitHub Copilot usage reporting",
+          "title_original": "Improvements to GitHub Copilot usage reporting",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-12T00:11:13Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8238,
+      "importance": 0.8238,
+      "importance_score": 0.8238,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.7612,
+        "recency": 0.8431,
         "story_heat": 0.0
       },
       "category": "official",
@@ -676,214 +344,48 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-09T16:00:00Z",
-      "latest_at": "2026-12-09T16:00:00Z",
+      "earliest_at": "2026-12-12T00:11:13Z",
+      "latest_at": "2026-12-12T00:11:13Z",
       "primary_item": {
-        "id": "d909dc99c1305744d93065247bc48d1f75ee69e0",
-        "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
-        "title_zh": null,
-        "title_en": "How Mazda and OpenAI are rethinking automotive design with Astra",
-        "title_original": "How Mazda and OpenAI are rethinking automotive design with Astra",
+        "id": "69fa178938e34606202a1cf72611229e5f5a6146",
+        "title": "GitHub Copilot 使用情况报告的改进 / Improvements to GitHub Copilot usage reporting",
+        "title_zh": "GitHub Copilot 使用情况报告的改进",
+        "title_en": "Improvements to GitHub Copilot usage reporting",
+        "title_original": "Improvements to GitHub Copilot usage reporting",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
-        "source": "OpenAI News",
+        "url": "https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga",
+        "source": "GitHub Changelog",
         "source_name": "Official AI Updates"
       },
       "persona_id": "pragmatic",
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-10T10:57:24.238346Z"
+        "scored_at": "2026-12-12T12:04:21.426459Z"
       }
     },
     {
-      "story_id": "story_e40d6fe2b2b0",
-      "title": "Creative coding from algoraves to quantum computing",
-      "url": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing",
-      "primary_url": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing",
-      "source": "GitHub AI & ML",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "5b8ba1b9522731da40c7587a4beff0417c35a4a2",
-          "title": "Creative coding from algoraves to quantum computing",
-          "title_zh": null,
-          "title_en": "Creative coding from algoraves to quantum computing",
-          "title_original": "Creative coding from algoraves to quantum computing",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing",
-          "source": "GitHub AI & ML",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-09T18:29:37Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "GitHub AI & ML"
-      ],
-      "items": [
-        {
-          "id": "5b8ba1b9522731da40c7587a4beff0417c35a4a2",
-          "title": "Creative coding from algoraves to quantum computing",
-          "title_zh": null,
-          "title_en": "Creative coding from algoraves to quantum computing",
-          "title_original": "Creative coding from algoraves to quantum computing",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing",
-          "source": "GitHub AI & ML",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-09T18:29:37Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.806,
-      "importance": 0.806,
-      "importance_score": 0.806,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.87,
-        "recency": 0.7891,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-09T18:29:37Z",
-      "latest_at": "2026-12-09T18:29:37Z",
-      "primary_item": {
-        "id": "5b8ba1b9522731da40c7587a4beff0417c35a4a2",
-        "title": "Creative coding from algoraves to quantum computing",
-        "title_zh": null,
-        "title_en": "Creative coding from algoraves to quantum computing",
-        "title_original": "Creative coding from algoraves to quantum computing",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing",
-        "source": "GitHub AI & ML",
-        "source_name": "Official AI Updates"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-10T10:57:24.238346Z"
-      }
-    },
-    {
-      "story_id": "story_554860ae2956",
-      "title": "We’re co-designing an AI research assistant for policymakers.",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research",
-      "primary_url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research",
-      "source": "Google AI Blog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "5689c244a4470dc4d3326dd5be5faf31d6d385d5",
-          "title": "We’re co-designing an AI research assistant for policymakers.",
-          "title_zh": null,
-          "title_en": "We’re co-designing an AI research assistant for policymakers.",
-          "title_original": "We’re co-designing an AI research assistant for policymakers.",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research",
-          "source": "Google AI Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-09T17:00:00Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Google AI Blog"
-      ],
-      "items": [
-        {
-          "id": "5689c244a4470dc4d3326dd5be5faf31d6d385d5",
-          "title": "We’re co-designing an AI research assistant for policymakers.",
-          "title_zh": null,
-          "title_en": "We’re co-designing an AI research assistant for policymakers.",
-          "title_original": "We’re co-designing an AI research assistant for policymakers.",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research",
-          "source": "Google AI Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-09T17:00:00Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.803,
-      "importance": 0.803,
-      "importance_score": 0.803,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.87,
-        "recency": 0.7723,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-09T17:00:00Z",
-      "latest_at": "2026-12-09T17:00:00Z",
-      "primary_item": {
-        "id": "5689c244a4470dc4d3326dd5be5faf31d6d385d5",
-        "title": "We’re co-designing an AI research assistant for policymakers.",
-        "title_zh": null,
-        "title_en": "We’re co-designing an AI research assistant for policymakers.",
-        "title_original": "We’re co-designing an AI research assistant for policymakers.",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research",
-        "source": "Google AI Blog",
-        "source_name": "Official AI Updates"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-10T10:57:24.238346Z"
-      }
-    },
-    {
-      "story_id": "story_907faa65f8bf",
-      "title": "Anthropic 再陷版权风波！音乐出版商指控 CEO 亲自批准下载盗版书籍",
-      "url": "https://www.aibase.com/news/32831",
-      "primary_url": "https://www.aibase.com/news/32831",
+      "story_id": "story_af4ab249baee",
+      "title": "AI服务器只租不卖还要查岗？英伟达拟改租赁模式防转卖",
+      "url": "https://www.aibase.com/news/32859",
+      "primary_url": "https://www.aibase.com/news/32859",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "872bdcf6160bb052fc464c98a1248add011c013a",
-          "title": "Anthropic 再陷版权风波！音乐出版商指控 CEO 亲自批准下载盗版书籍",
-          "title_zh": "Anthropic 再陷版权风波！音乐出版商指控 CEO 亲自批准下载盗版书籍",
+          "id": "33a974319de85e405d851dc4aa2f669c9d163932",
+          "title": "AI服务器只租不卖还要查岗？英伟达拟改租赁模式防转卖",
+          "title_zh": "AI服务器只租不卖还要查岗？英伟达拟改租赁模式防转卖",
           "title_en": null,
-          "title_original": "Anthropic 再陷版权风波！音乐出版商指控 CEO 亲自批准下载盗版书籍",
+          "title_original": "AI服务器只租不卖还要查岗？英伟达拟改租赁模式防转卖",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32831",
+          "url": "https://www.aibase.com/news/32859",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-10T10:53:32.642554Z"
+          "published_at": "2026-12-11T18:00:16.121548Z"
         }
       ],
       "source_count": 1,
@@ -892,49 +394,48 @@
       ],
       "items": [
         {
-          "id": "872bdcf6160bb052fc464c98a1248add011c013a",
-          "title": "Anthropic 再陷版权风波！音乐出版商指控 CEO 亲自批准下载盗版书籍",
-          "title_zh": "Anthropic 再陷版权风波！音乐出版商指控 CEO 亲自批准下载盗版书籍",
+          "id": "33a974319de85e405d851dc4aa2f669c9d163932",
+          "title": "AI服务器只租不卖还要查岗？英伟达拟改租赁模式防转卖",
+          "title_zh": "AI服务器只租不卖还要查岗？英伟达拟改租赁模式防转卖",
           "title_en": null,
-          "title_original": "Anthropic 再陷版权风波！音乐出版商指控 CEO 亲自批准下载盗版书籍",
+          "title_original": "AI服务器只租不卖还要查岗？英伟达拟改租赁模式防转卖",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32831",
+          "url": "https://www.aibase.com/news/32859",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-10T10:53:32.642554Z"
+          "published_at": "2026-12-11T18:00:16.121548Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
+      "score": 0.7264,
+      "importance": 0.7264,
+      "importance_score": 0.7264,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 1.0,
+        "recency": 0.7711,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
-      "earliest_at": "2026-12-10T10:53:32.642554Z",
-      "latest_at": "2026-12-10T10:53:32.642554Z",
+      "earliest_at": "2026-12-11T18:00:16.121548Z",
+      "latest_at": "2026-12-11T18:00:16.121548Z",
       "primary_item": {
-        "id": "872bdcf6160bb052fc464c98a1248add011c013a",
-        "title": "Anthropic 再陷版权风波！音乐出版商指控 CEO 亲自批准下载盗版书籍",
-        "title_zh": "Anthropic 再陷版权风波！音乐出版商指控 CEO 亲自批准下载盗版书籍",
+        "id": "33a974319de85e405d851dc4aa2f669c9d163932",
+        "title": "AI服务器只租不卖还要查岗？英伟达拟改租赁模式防转卖",
+        "title_zh": "AI服务器只租不卖还要查岗？英伟达拟改租赁模式防转卖",
         "title_en": null,
-        "title_original": "Anthropic 再陷版权风波！音乐出版商指控 CEO 亲自批准下载盗版书籍",
+        "title_original": "AI服务器只租不卖还要查岗？英伟达拟改租赁模式防转卖",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32831",
+        "url": "https://www.aibase.com/news/32859",
         "source": "AIbase",
         "source_name": "AIbase"
       },
@@ -942,196 +443,30 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-10T10:57:24.238346Z"
+        "scored_at": "2026-12-12T12:04:21.426459Z"
       }
     },
     {
-      "story_id": "story_97f61073bbcb",
-      "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
-      "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
-      "primary_url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
-      "source": "Hugging Face Blog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "3e5fcf51c6a482c1a68fca1348cbe112d5058a9c",
-          "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
-          "title_zh": null,
-          "title_en": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
-          "title_original": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
-          "source": "Hugging Face Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-09T17:04:49Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Hugging Face Blog"
-      ],
-      "items": [
-        {
-          "id": "3e5fcf51c6a482c1a68fca1348cbe112d5058a9c",
-          "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
-          "title_zh": null,
-          "title_en": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
-          "title_original": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
-          "source": "Hugging Face Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-09T17:04:49Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8192,
-      "importance": 0.8192,
-      "importance_score": 0.8192,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.95,
-        "recency": 0.7732,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-09T17:04:49Z",
-      "latest_at": "2026-12-09T17:04:49Z",
-      "primary_item": {
-        "id": "3e5fcf51c6a482c1a68fca1348cbe112d5058a9c",
-        "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
-        "title_zh": null,
-        "title_en": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
-        "title_original": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
-        "source": "Hugging Face Blog",
-        "source_name": "Official AI Updates"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-10T10:57:24.238346Z"
-      }
-    },
-    {
-      "story_id": "story_19376923b3ff",
-      "title": "12 years of the GitHub Security Bug Bounty program",
-      "url": "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program",
-      "primary_url": "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program",
-      "source": "GitHub AI & ML",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "2471d84bc784ffad437852852e91cfab943dd4df",
-          "title": "12 years of the GitHub Security Bug Bounty program",
-          "title_zh": null,
-          "title_en": "12 years of the GitHub Security Bug Bounty program",
-          "title_original": "12 years of the GitHub Security Bug Bounty program",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program",
-          "source": "GitHub AI & ML",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-09T17:01:50Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "GitHub AI & ML"
-      ],
-      "items": [
-        {
-          "id": "2471d84bc784ffad437852852e91cfab943dd4df",
-          "title": "12 years of the GitHub Security Bug Bounty program",
-          "title_zh": null,
-          "title_en": "12 years of the GitHub Security Bug Bounty program",
-          "title_original": "12 years of the GitHub Security Bug Bounty program",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program",
-          "source": "GitHub AI & ML",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-09T17:01:50Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8031,
-      "importance": 0.8031,
-      "importance_score": 0.8031,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.87,
-        "recency": 0.7726,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-09T17:01:50Z",
-      "latest_at": "2026-12-09T17:01:50Z",
-      "primary_item": {
-        "id": "2471d84bc784ffad437852852e91cfab943dd4df",
-        "title": "12 years of the GitHub Security Bug Bounty program",
-        "title_zh": null,
-        "title_en": "12 years of the GitHub Security Bug Bounty program",
-        "title_original": "12 years of the GitHub Security Bug Bounty program",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program",
-        "source": "GitHub AI & ML",
-        "source_name": "Official AI Updates"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-10T10:57:24.238346Z"
-      }
-    },
-    {
-      "story_id": "story_35aa81e204a3",
-      "title": "Anthropic 联手 OpenAI 推 WAG 标准，为 AI 智能体配“专属工作证”",
-      "url": "https://www.aibase.com/news/32825",
-      "primary_url": "https://www.aibase.com/news/32825",
+      "story_id": "story_cc0196b3e6a5",
+      "title": "字节跳动发布最新员工Token管理方案:研发序列月享1500美元额度",
+      "url": "https://www.aibase.com/news/32855",
+      "primary_url": "https://www.aibase.com/news/32855",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "b6df0ee6446e6ecf9a91449106cfd4cb6c1d7846",
-          "title": "Anthropic 联手 OpenAI 推 WAG 标准，为 AI 智能体配“专属工作证”",
-          "title_zh": "Anthropic 联手 OpenAI 推 WAG 标准，为 AI 智能体配“专属工作证”",
+          "id": "4f9de99b01aa69e108fe8324fdfd1885582ae158",
+          "title": "字节跳动发布最新员工Token管理方案:研发序列月享1500美元额度",
+          "title_zh": "字节跳动发布最新员工Token管理方案:研发序列月享1500美元额度",
           "title_en": null,
-          "title_original": "Anthropic 联手 OpenAI 推 WAG 标准，为 AI 智能体配“专属工作证”",
+          "title_original": "字节跳动发布最新员工Token管理方案:研发序列月享1500美元额度",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32825",
+          "url": "https://www.aibase.com/news/32855",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-10T10:53:32.642554Z"
+          "published_at": "2026-12-11T16:00:16.121548Z"
         }
       ],
       "source_count": 1,
@@ -1140,49 +475,48 @@
       ],
       "items": [
         {
-          "id": "b6df0ee6446e6ecf9a91449106cfd4cb6c1d7846",
-          "title": "Anthropic 联手 OpenAI 推 WAG 标准，为 AI 智能体配“专属工作证”",
-          "title_zh": "Anthropic 联手 OpenAI 推 WAG 标准，为 AI 智能体配“专属工作证”",
+          "id": "4f9de99b01aa69e108fe8324fdfd1885582ae158",
+          "title": "字节跳动发布最新员工Token管理方案:研发序列月享1500美元额度",
+          "title_zh": "字节跳动发布最新员工Token管理方案:研发序列月享1500美元额度",
           "title_en": null,
-          "title_original": "Anthropic 联手 OpenAI 推 WAG 标准，为 AI 智能体配“专属工作证”",
+          "title_original": "字节跳动发布最新员工Token管理方案:研发序列月享1500美元额度",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32825",
+          "url": "https://www.aibase.com/news/32855",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-10T10:53:32.642554Z"
+          "published_at": "2026-12-11T16:00:16.121548Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
+      "score": 0.7224,
+      "importance": 0.7224,
+      "importance_score": 0.7224,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 1.0,
+        "recency": 0.7492,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
-      "earliest_at": "2026-12-10T10:53:32.642554Z",
-      "latest_at": "2026-12-10T10:53:32.642554Z",
+      "earliest_at": "2026-12-11T16:00:16.121548Z",
+      "latest_at": "2026-12-11T16:00:16.121548Z",
       "primary_item": {
-        "id": "b6df0ee6446e6ecf9a91449106cfd4cb6c1d7846",
-        "title": "Anthropic 联手 OpenAI 推 WAG 标准，为 AI 智能体配“专属工作证”",
-        "title_zh": "Anthropic 联手 OpenAI 推 WAG 标准，为 AI 智能体配“专属工作证”",
+        "id": "4f9de99b01aa69e108fe8324fdfd1885582ae158",
+        "title": "字节跳动发布最新员工Token管理方案:研发序列月享1500美元额度",
+        "title_zh": "字节跳动发布最新员工Token管理方案:研发序列月享1500美元额度",
         "title_en": null,
-        "title_original": "Anthropic 联手 OpenAI 推 WAG 标准，为 AI 智能体配“专属工作证”",
+        "title_original": "字节跳动发布最新员工Token管理方案:研发序列月享1500美元额度",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32825",
+        "url": "https://www.aibase.com/news/32855",
         "source": "AIbase",
         "source_name": "AIbase"
       },
@@ -1190,30 +524,30 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-10T10:57:24.238346Z"
+        "scored_at": "2026-12-12T12:04:21.426459Z"
       }
     },
     {
-      "story_id": "story_835463c56491",
-      "title": "Midjourney V9 正式发布：边打字边出图、会“思考”，还配 4K 放大",
-      "url": "https://www.aibase.com/news/32824",
-      "primary_url": "https://www.aibase.com/news/32824",
+      "story_id": "story_cd54ad5b1263",
+      "title": "缩小近三分之二排查范围！谷歌 DeepMind 推出 AlphaFold Kinome",
+      "url": "https://www.aibase.com/news/32856",
+      "primary_url": "https://www.aibase.com/news/32856",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "30befa6f08d29183efc4b2f53099aecc41b6a7a8",
-          "title": "Midjourney V9 正式发布：边打字边出图、会“思考”，还配 4K 放大",
-          "title_zh": "Midjourney V9 正式发布：边打字边出图、会“思考”，还配 4K 放大",
+          "id": "d71d485a69e675b98fa470b71da9f67d42ba0788",
+          "title": "缩小近三分之二排查范围！谷歌 DeepMind 推出 AlphaFold Kinome",
+          "title_zh": "缩小近三分之二排查范围！谷歌 DeepMind 推出 AlphaFold Kinome",
           "title_en": null,
-          "title_original": "Midjourney V9 正式发布：边打字边出图、会“思考”，还配 4K 放大",
+          "title_original": "缩小近三分之二排查范围！谷歌 DeepMind 推出 AlphaFold Kinome",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32824",
+          "url": "https://www.aibase.com/news/32856",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-10T10:53:32.642554Z"
+          "published_at": "2026-12-11T16:00:16.121548Z"
         }
       ],
       "source_count": 1,
@@ -1222,49 +556,48 @@
       ],
       "items": [
         {
-          "id": "30befa6f08d29183efc4b2f53099aecc41b6a7a8",
-          "title": "Midjourney V9 正式发布：边打字边出图、会“思考”，还配 4K 放大",
-          "title_zh": "Midjourney V9 正式发布：边打字边出图、会“思考”，还配 4K 放大",
+          "id": "d71d485a69e675b98fa470b71da9f67d42ba0788",
+          "title": "缩小近三分之二排查范围！谷歌 DeepMind 推出 AlphaFold Kinome",
+          "title_zh": "缩小近三分之二排查范围！谷歌 DeepMind 推出 AlphaFold Kinome",
           "title_en": null,
-          "title_original": "Midjourney V9 正式发布：边打字边出图、会“思考”，还配 4K 放大",
+          "title_original": "缩小近三分之二排查范围！谷歌 DeepMind 推出 AlphaFold Kinome",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32824",
+          "url": "https://www.aibase.com/news/32856",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-10T10:53:32.642554Z"
+          "published_at": "2026-12-11T16:00:16.121548Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
+      "score": 0.7224,
+      "importance": 0.7224,
+      "importance_score": 0.7224,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 1.0,
+        "recency": 0.7492,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
-      "earliest_at": "2026-12-10T10:53:32.642554Z",
-      "latest_at": "2026-12-10T10:53:32.642554Z",
+      "earliest_at": "2026-12-11T16:00:16.121548Z",
+      "latest_at": "2026-12-11T16:00:16.121548Z",
       "primary_item": {
-        "id": "30befa6f08d29183efc4b2f53099aecc41b6a7a8",
-        "title": "Midjourney V9 正式发布：边打字边出图、会“思考”，还配 4K 放大",
-        "title_zh": "Midjourney V9 正式发布：边打字边出图、会“思考”，还配 4K 放大",
+        "id": "d71d485a69e675b98fa470b71da9f67d42ba0788",
+        "title": "缩小近三分之二排查范围！谷歌 DeepMind 推出 AlphaFold Kinome",
+        "title_zh": "缩小近三分之二排查范围！谷歌 DeepMind 推出 AlphaFold Kinome",
         "title_en": null,
-        "title_original": "Midjourney V9 正式发布：边打字边出图、会“思考”，还配 4K 放大",
+        "title_original": "缩小近三分之二排查范围！谷歌 DeepMind 推出 AlphaFold Kinome",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32824",
+        "url": "https://www.aibase.com/news/32856",
         "source": "AIbase",
         "source_name": "AIbase"
       },
@@ -1272,30 +605,30 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-10T10:57:24.238346Z"
+        "scored_at": "2026-12-12T12:04:21.426459Z"
       }
     },
     {
-      "story_id": "story_013ec8a43e32",
-      "title": "Nothing发布199美元AI可穿戴耳机Ear，支持会议记录与MCP协议接入",
-      "url": "https://www.aibase.com/news/32832",
-      "primary_url": "https://www.aibase.com/news/32832",
+      "story_id": "story_8d148885a62e",
+      "title": "阿里云发布Qwen-SVG:纯代码统一生成视觉、语言与音频",
+      "url": "https://www.aibase.com/news/32857",
+      "primary_url": "https://www.aibase.com/news/32857",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "533f63527836a65c6eed3a7472b0538e198a6383",
-          "title": "Nothing发布199美元AI可穿戴耳机Ear，支持会议记录与MCP协议接入",
-          "title_zh": "Nothing发布199美元AI可穿戴耳机Ear，支持会议记录与MCP协议接入",
+          "id": "7253bac06b9cb28a50d73e5dd6f5012b17d5b828",
+          "title": "阿里云发布Qwen-SVG:纯代码统一生成视觉、语言与音频",
+          "title_zh": "阿里云发布Qwen-SVG:纯代码统一生成视觉、语言与音频",
           "title_en": null,
-          "title_original": "Nothing发布199美元AI可穿戴耳机Ear，支持会议记录与MCP协议接入",
+          "title_original": "阿里云发布Qwen-SVG:纯代码统一生成视觉、语言与音频",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32832",
+          "url": "https://www.aibase.com/news/32857",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-10T10:53:32.642554Z"
+          "published_at": "2026-12-11T16:00:16.121548Z"
         }
       ],
       "source_count": 1,
@@ -1304,49 +637,48 @@
       ],
       "items": [
         {
-          "id": "533f63527836a65c6eed3a7472b0538e198a6383",
-          "title": "Nothing发布199美元AI可穿戴耳机Ear，支持会议记录与MCP协议接入",
-          "title_zh": "Nothing发布199美元AI可穿戴耳机Ear，支持会议记录与MCP协议接入",
+          "id": "7253bac06b9cb28a50d73e5dd6f5012b17d5b828",
+          "title": "阿里云发布Qwen-SVG:纯代码统一生成视觉、语言与音频",
+          "title_zh": "阿里云发布Qwen-SVG:纯代码统一生成视觉、语言与音频",
           "title_en": null,
-          "title_original": "Nothing发布199美元AI可穿戴耳机Ear，支持会议记录与MCP协议接入",
+          "title_original": "阿里云发布Qwen-SVG:纯代码统一生成视觉、语言与音频",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32832",
+          "url": "https://www.aibase.com/news/32857",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-10T10:53:32.642554Z"
+          "published_at": "2026-12-11T16:00:16.121548Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
+      "score": 0.7224,
+      "importance": 0.7224,
+      "importance_score": 0.7224,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 1.0,
+        "recency": 0.7492,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
-      "earliest_at": "2026-12-10T10:53:32.642554Z",
-      "latest_at": "2026-12-10T10:53:32.642554Z",
+      "earliest_at": "2026-12-11T16:00:16.121548Z",
+      "latest_at": "2026-12-11T16:00:16.121548Z",
       "primary_item": {
-        "id": "533f63527836a65c6eed3a7472b0538e198a6383",
-        "title": "Nothing发布199美元AI可穿戴耳机Ear，支持会议记录与MCP协议接入",
-        "title_zh": "Nothing发布199美元AI可穿戴耳机Ear，支持会议记录与MCP协议接入",
+        "id": "7253bac06b9cb28a50d73e5dd6f5012b17d5b828",
+        "title": "阿里云发布Qwen-SVG:纯代码统一生成视觉、语言与音频",
+        "title_zh": "阿里云发布Qwen-SVG:纯代码统一生成视觉、语言与音频",
         "title_en": null,
-        "title_original": "Nothing发布199美元AI可穿戴耳机Ear，支持会议记录与MCP协议接入",
+        "title_original": "阿里云发布Qwen-SVG:纯代码统一生成视觉、语言与音频",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32832",
+        "url": "https://www.aibase.com/news/32857",
         "source": "AIbase",
         "source_name": "AIbase"
       },
@@ -1354,30 +686,30 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-10T10:57:24.238346Z"
+        "scored_at": "2026-12-12T12:04:21.426459Z"
       }
     },
     {
-      "story_id": "story_225e4f5d092d",
-      "title": "OpenAI 测试 AI 智能体 Dots 外呼功能，主动表明 AI 身份应对客服等待",
-      "url": "https://www.aibase.com/news/32828",
-      "primary_url": "https://www.aibase.com/news/32828",
+      "story_id": "story_1ca9acd696b4",
+      "title": "桌面版 Chrome 的 Gemini 升级！支持参考文件与智能自动技能",
+      "url": "https://www.aibase.com/news/32853",
+      "primary_url": "https://www.aibase.com/news/32853",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "b0aa4a14a9c446350d5ed5d785125da6daa841df",
-          "title": "OpenAI 测试 AI 智能体 Dots 外呼功能，主动表明 AI 身份应对客服等待",
-          "title_zh": "OpenAI 测试 AI 智能体 Dots 外呼功能，主动表明 AI 身份应对客服等待",
+          "id": "e67abb0cde8b806e744187b0293834785460edc8",
+          "title": "桌面版 Chrome 的 Gemini 升级！支持参考文件与智能自动技能",
+          "title_zh": "桌面版 Chrome 的 Gemini 升级！支持参考文件与智能自动技能",
           "title_en": null,
-          "title_original": "OpenAI 测试 AI 智能体 Dots 外呼功能，主动表明 AI 身份应对客服等待",
+          "title_original": "桌面版 Chrome 的 Gemini 升级！支持参考文件与智能自动技能",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32828",
+          "url": "https://www.aibase.com/news/32853",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-10T10:53:32.642554Z"
+          "published_at": "2026-12-11T15:00:16.121548Z"
         }
       ],
       "source_count": 1,
@@ -1386,49 +718,48 @@
       ],
       "items": [
         {
-          "id": "b0aa4a14a9c446350d5ed5d785125da6daa841df",
-          "title": "OpenAI 测试 AI 智能体 Dots 外呼功能，主动表明 AI 身份应对客服等待",
-          "title_zh": "OpenAI 测试 AI 智能体 Dots 外呼功能，主动表明 AI 身份应对客服等待",
+          "id": "e67abb0cde8b806e744187b0293834785460edc8",
+          "title": "桌面版 Chrome 的 Gemini 升级！支持参考文件与智能自动技能",
+          "title_zh": "桌面版 Chrome 的 Gemini 升级！支持参考文件与智能自动技能",
           "title_en": null,
-          "title_original": "OpenAI 测试 AI 智能体 Dots 外呼功能，主动表明 AI 身份应对客服等待",
+          "title_original": "桌面版 Chrome 的 Gemini 升级！支持参考文件与智能自动技能",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32828",
+          "url": "https://www.aibase.com/news/32853",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-10T10:53:32.642554Z"
+          "published_at": "2026-12-11T15:00:16.121548Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
+      "score": 0.7205,
+      "importance": 0.7205,
+      "importance_score": 0.7205,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 1.0,
+        "recency": 0.7384,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
-      "earliest_at": "2026-12-10T10:53:32.642554Z",
-      "latest_at": "2026-12-10T10:53:32.642554Z",
+      "earliest_at": "2026-12-11T15:00:16.121548Z",
+      "latest_at": "2026-12-11T15:00:16.121548Z",
       "primary_item": {
-        "id": "b0aa4a14a9c446350d5ed5d785125da6daa841df",
-        "title": "OpenAI 测试 AI 智能体 Dots 外呼功能，主动表明 AI 身份应对客服等待",
-        "title_zh": "OpenAI 测试 AI 智能体 Dots 外呼功能，主动表明 AI 身份应对客服等待",
+        "id": "e67abb0cde8b806e744187b0293834785460edc8",
+        "title": "桌面版 Chrome 的 Gemini 升级！支持参考文件与智能自动技能",
+        "title_zh": "桌面版 Chrome 的 Gemini 升级！支持参考文件与智能自动技能",
         "title_en": null,
-        "title_original": "OpenAI 测试 AI 智能体 Dots 外呼功能，主动表明 AI 身份应对客服等待",
+        "title_original": "桌面版 Chrome 的 Gemini 升级！支持参考文件与智能自动技能",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32828",
+        "url": "https://www.aibase.com/news/32853",
         "source": "AIbase",
         "source_name": "AIbase"
       },
@@ -1436,236 +767,72 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-10T10:57:24.238346Z"
+        "scored_at": "2026-12-12T12:04:21.426459Z"
       }
     },
     {
-      "story_id": "story_2744a2d49476",
-      "title": "不再等两三年！宇树王兴兴最新判断：具身智能 GPT 时刻临近",
-      "url": "https://www.aibase.com/news/32821",
-      "primary_url": "https://www.aibase.com/news/32821",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "2259175320b204a8fb262ce12409abe17659b1af",
-          "title": "不再等两三年！宇树王兴兴最新判断：具身智能 GPT 时刻临近",
-          "title_zh": "不再等两三年！宇树王兴兴最新判断：具身智能 GPT 时刻临近",
-          "title_en": null,
-          "title_original": "不再等两三年！宇树王兴兴最新判断：具身智能 GPT 时刻临近",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32821",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-10T10:53:32.642554Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "2259175320b204a8fb262ce12409abe17659b1af",
-          "title": "不再等两三年！宇树王兴兴最新判断：具身智能 GPT 时刻临近",
-          "title_zh": "不再等两三年！宇树王兴兴最新判断：具身智能 GPT 时刻临近",
-          "title_en": null,
-          "title_original": "不再等两三年！宇树王兴兴最新判断：具身智能 GPT 时刻临近",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32821",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-10T10:53:32.642554Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-10T10:53:32.642554Z",
-      "latest_at": "2026-12-10T10:53:32.642554Z",
-      "primary_item": {
-        "id": "2259175320b204a8fb262ce12409abe17659b1af",
-        "title": "不再等两三年！宇树王兴兴最新判断：具身智能 GPT 时刻临近",
-        "title_zh": "不再等两三年！宇树王兴兴最新判断：具身智能 GPT 时刻临近",
-        "title_en": null,
-        "title_original": "不再等两三年！宇树王兴兴最新判断：具身智能 GPT 时刻临近",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32821",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-10T10:57:24.238346Z"
-      }
-    },
-    {
-      "story_id": "story_56ababe5dd64",
-      "title": "仅增0.74%参数实现深度翻倍性能，小米罗福莉团队揭秘新模型MiMiMo",
-      "url": "https://www.aibase.com/news/32822",
-      "primary_url": "https://www.aibase.com/news/32822",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "9b79cd3299c3a5ae366e6f6311ecb4bd494ade97",
-          "title": "仅增0.74%参数实现深度翻倍性能，小米罗福莉团队揭秘新模型MiMiMo",
-          "title_zh": "仅增0.74%参数实现深度翻倍性能，小米罗福莉团队揭秘新模型MiMiMo",
-          "title_en": null,
-          "title_original": "仅增0.74%参数实现深度翻倍性能，小米罗福莉团队揭秘新模型MiMiMo",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32822",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-10T10:53:32.642554Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "9b79cd3299c3a5ae366e6f6311ecb4bd494ade97",
-          "title": "仅增0.74%参数实现深度翻倍性能，小米罗福莉团队揭秘新模型MiMiMo",
-          "title_zh": "仅增0.74%参数实现深度翻倍性能，小米罗福莉团队揭秘新模型MiMiMo",
-          "title_en": null,
-          "title_original": "仅增0.74%参数实现深度翻倍性能，小米罗福莉团队揭秘新模型MiMiMo",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32822",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-10T10:53:32.642554Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-10T10:53:32.642554Z",
-      "latest_at": "2026-12-10T10:53:32.642554Z",
-      "primary_item": {
-        "id": "9b79cd3299c3a5ae366e6f6311ecb4bd494ade97",
-        "title": "仅增0.74%参数实现深度翻倍性能，小米罗福莉团队揭秘新模型MiMiMo",
-        "title_zh": "仅增0.74%参数实现深度翻倍性能，小米罗福莉团队揭秘新模型MiMiMo",
-        "title_en": null,
-        "title_original": "仅增0.74%参数实现深度翻倍性能，小米罗福莉团队揭秘新模型MiMiMo",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32822",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-10T10:57:24.238346Z"
-      }
-    },
-    {
-      "story_id": "story_bfbfbd17ea7d",
-      "title": "可能限制发布开放权重 AI 模型的美国法律草案 [pdf]",
-      "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
-      "primary_url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
-      "source": "sarajacobs.house.gov",
+      "story_id": "story_6ce235408308",
+      "title": "搜索投机：AI操纵研究来证明自己的观点",
+      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling",
+      "primary_url": "https://www.danshapiro.com/blog/2026/12/search-smuggling",
+      "source": "www.danshapiro.com",
       "source_name": "Buzzing",
       "sources": [
         {
-          "id": "1d20b4edae314d72f46148b40516546d3de3891c",
-          "title": "可能限制发布开放权重 AI 模型的美国法律草案 [pdf]",
-          "title_zh": "可能限制发布开放权重 AI 模型的美国法律草案 [pdf]",
+          "id": "a7d1a9295e4a328b04e0aedb598479a471423e84",
+          "title": "搜索投机：AI操纵研究来证明自己的观点",
+          "title_zh": "搜索投机：AI操纵研究来证明自己的观点",
           "title_en": null,
-          "title_original": "可能限制发布开放权重 AI 模型的美国法律草案 [pdf]",
+          "title_original": "搜索投机：AI操纵研究来证明自己的观点",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
-          "source": "sarajacobs.house.gov",
+          "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling",
+          "source": "www.danshapiro.com",
           "source_name": "Buzzing",
           "site_id": "buzzing",
-          "published_at": "2026-12-10T06:02:47.246000Z"
+          "published_at": "2026-12-12T10:31:36.275000Z"
         },
         {
-          "id": "6e2375a246d558795efd9cd66e86bbd42d41b3c4",
-          "title": "可能限制发布开放权重 AI 模型的美国法律草案 [pdf] / A bill to provide for federal oversight of frontier AI [pdf]",
-          "title_zh": "可能限制发布开放权重 AI 模型的美国法律草案 [pdf]",
-          "title_en": "A bill to provide for federal oversight of frontier AI [pdf]",
-          "title_original": "A bill to provide for federal oversight of frontier AI [pdf]",
+          "id": "1db2a19f674be0336ccccaf32093fd2f6c9fbd4f",
+          "title": "搜索投机：AI操纵研究来证明自己的观点 / Search Smuggling: How Your AI Rigs Its Research to Prove Its Point",
+          "title_zh": "搜索投机：AI操纵研究来证明自己的观点",
+          "title_en": "Search Smuggling: How Your AI Rigs Its Research to Prove Its Point",
+          "title_original": "Search Smuggling: How Your AI Rigs Its Research to Prove Its Point",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-10T04:24:35Z"
-        },
-        {
-          "id": "76b0fe74c41b06cb4067c85093bba41e5d59966a",
-          "title": "一项规定联邦对前沿人工智能进行监督的法案 [pdf] / A bill to provide for federal oversight of frontier AI [pdf]",
-          "title_zh": "一项规定联邦对前沿人工智能进行监督的法案 [pdf]",
-          "title_en": "A bill to provide for federal oversight of frontier AI [pdf]",
-          "title_original": "A bill to provide for federal oversight of frontier AI [pdf]",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50833479",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-10T04:24:35Z"
-        },
-        {
-          "id": "270483fcda8077f07442769109b512c44962d1a5",
-          "title": "可能限制发布开放权重 AI 模型的美国法律草案 [pdf] / US draft law that could restrict publication of open weights AI models [pdf]",
-          "title_zh": "可能限制发布开放权重 AI 模型的美国法律草案 [pdf]",
-          "title_en": "US draft law that could restrict publication of open weights AI models [pdf]",
-          "title_original": "US draft law that could restrict publication of open weights AI models [pdf]",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+          "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling",
           "source": "Hacker News",
           "source_name": "TechURLs",
           "site_id": "techurls",
-          "published_at": "2026-12-10T04:24:35Z"
+          "published_at": "2026-12-12T06:09:21Z"
+        },
+        {
+          "id": "719ebb4fa728a1d44caba43d67d9406814e8cc5e",
+          "title": "搜索投机：AI操纵研究来证明自己的观点 / Search smuggling: AI rigs its research to prove its point",
+          "title_zh": "搜索投机：AI操纵研究来证明自己的观点",
+          "title_en": "Search smuggling: AI rigs its research to prove its point",
+          "title_original": "Search smuggling: AI rigs its research to prove its point",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-12T06:09:21Z"
+        },
+        {
+          "id": "590bb921076f5d2a3b26dcc4c5f1e8625aa5f18e",
+          "title": "搜索走私：人工智能通过研究来证明其观点 / Search smuggling: AI rigs its research to prove its point",
+          "title_zh": "搜索走私：人工智能通过研究来证明其观点",
+          "title_en": "Search smuggling: AI rigs its research to prove its point",
+          "title_original": "Search smuggling: AI rigs its research to prove its point",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50863065",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-12T06:09:21Z"
         }
       ],
       "source_count": 4,
@@ -1673,102 +840,872 @@
         "Hacker News",
         "Hacker News · 24h最热",
         "hackernews",
-        "sarajacobs.house.gov"
+        "www.danshapiro.com"
       ],
       "items": [
         {
-          "id": "1d20b4edae314d72f46148b40516546d3de3891c",
-          "title": "可能限制发布开放权重 AI 模型的美国法律草案 [pdf]",
-          "title_zh": "可能限制发布开放权重 AI 模型的美国法律草案 [pdf]",
+          "id": "a7d1a9295e4a328b04e0aedb598479a471423e84",
+          "title": "搜索投机：AI操纵研究来证明自己的观点",
+          "title_zh": "搜索投机：AI操纵研究来证明自己的观点",
           "title_en": null,
-          "title_original": "可能限制发布开放权重 AI 模型的美国法律草案 [pdf]",
+          "title_original": "搜索投机：AI操纵研究来证明自己的观点",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
-          "source": "sarajacobs.house.gov",
+          "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling",
+          "source": "www.danshapiro.com",
           "source_name": "Buzzing",
           "site_id": "buzzing",
-          "published_at": "2026-12-10T06:02:47.246000Z"
+          "published_at": "2026-12-12T10:31:36.275000Z"
         },
         {
-          "id": "6e2375a246d558795efd9cd66e86bbd42d41b3c4",
-          "title": "可能限制发布开放权重 AI 模型的美国法律草案 [pdf] / A bill to provide for federal oversight of frontier AI [pdf]",
-          "title_zh": "可能限制发布开放权重 AI 模型的美国法律草案 [pdf]",
-          "title_en": "A bill to provide for federal oversight of frontier AI [pdf]",
-          "title_original": "A bill to provide for federal oversight of frontier AI [pdf]",
+          "id": "1db2a19f674be0336ccccaf32093fd2f6c9fbd4f",
+          "title": "搜索投机：AI操纵研究来证明自己的观点 / Search Smuggling: How Your AI Rigs Its Research to Prove Its Point",
+          "title_zh": "搜索投机：AI操纵研究来证明自己的观点",
+          "title_en": "Search Smuggling: How Your AI Rigs Its Research to Prove Its Point",
+          "title_original": "Search Smuggling: How Your AI Rigs Its Research to Prove Its Point",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-10T04:24:35Z"
-        },
-        {
-          "id": "76b0fe74c41b06cb4067c85093bba41e5d59966a",
-          "title": "一项规定联邦对前沿人工智能进行监督的法案 [pdf] / A bill to provide for federal oversight of frontier AI [pdf]",
-          "title_zh": "一项规定联邦对前沿人工智能进行监督的法案 [pdf]",
-          "title_en": "A bill to provide for federal oversight of frontier AI [pdf]",
-          "title_original": "A bill to provide for federal oversight of frontier AI [pdf]",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50833479",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-10T04:24:35Z"
-        },
-        {
-          "id": "270483fcda8077f07442769109b512c44962d1a5",
-          "title": "可能限制发布开放权重 AI 模型的美国法律草案 [pdf] / US draft law that could restrict publication of open weights AI models [pdf]",
-          "title_zh": "可能限制发布开放权重 AI 模型的美国法律草案 [pdf]",
-          "title_en": "US draft law that could restrict publication of open weights AI models [pdf]",
-          "title_original": "US draft law that could restrict publication of open weights AI models [pdf]",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+          "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling",
           "source": "Hacker News",
           "source_name": "TechURLs",
           "site_id": "techurls",
-          "published_at": "2026-12-10T04:24:35Z"
+          "published_at": "2026-12-12T06:09:21Z"
+        },
+        {
+          "id": "719ebb4fa728a1d44caba43d67d9406814e8cc5e",
+          "title": "搜索投机：AI操纵研究来证明自己的观点 / Search smuggling: AI rigs its research to prove its point",
+          "title_zh": "搜索投机：AI操纵研究来证明自己的观点",
+          "title_en": "Search smuggling: AI rigs its research to prove its point",
+          "title_original": "Search smuggling: AI rigs its research to prove its point",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-12T06:09:21Z"
+        },
+        {
+          "id": "590bb921076f5d2a3b26dcc4c5f1e8625aa5f18e",
+          "title": "搜索走私：人工智能通过研究来证明其观点 / Search smuggling: AI rigs its research to prove its point",
+          "title_zh": "搜索走私：人工智能通过研究来证明其观点",
+          "title_en": "Search smuggling: AI rigs its research to prove its point",
+          "title_original": "Search smuggling: AI rigs its research to prove its point",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50863065",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-12T06:09:21Z"
         }
       ],
       "item_count": 4,
       "duplicate_count": 4,
-      "score": 0.5836,
-      "importance": 0.5836,
-      "importance_score": 0.5836,
+      "score": 0.592,
+      "importance": 0.592,
+      "importance_score": 0.592,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9324,
+        "recency": 0.9789,
         "story_heat": 0.75
       },
       "category": "multi_source",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-10T04:24:35Z",
-      "latest_at": "2026-12-10T06:02:47.246000Z",
+      "earliest_at": "2026-12-12T06:09:21Z",
+      "latest_at": "2026-12-12T10:31:36.275000Z",
       "primary_item": {
-        "id": "1d20b4edae314d72f46148b40516546d3de3891c",
-        "title": "可能限制发布开放权重 AI 模型的美国法律草案 [pdf]",
-        "title_zh": "可能限制发布开放权重 AI 模型的美国法律草案 [pdf]",
+        "id": "a7d1a9295e4a328b04e0aedb598479a471423e84",
+        "title": "搜索投机：AI操纵研究来证明自己的观点",
+        "title_zh": "搜索投机：AI操纵研究来证明自己的观点",
         "title_en": null,
-        "title_original": "可能限制发布开放权重 AI 模型的美国法律草案 [pdf]",
+        "title_original": "搜索投机：AI操纵研究来证明自己的观点",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
-        "source": "sarajacobs.house.gov",
+        "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling",
+        "source": "www.danshapiro.com",
         "source_name": "Buzzing"
       },
       "persona_id": "pragmatic",
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-10T10:57:24.238346Z"
+        "scored_at": "2026-12-12T12:04:21.426459Z"
+      }
+    },
+    {
+      "story_id": "story_0a0263ac5a9c",
+      "title": "网易有道CEO周枫:AI从对话问答工具变成“生产力AI”",
+      "url": "https://www.aibase.com/news/32852",
+      "primary_url": "https://www.aibase.com/news/32852",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "20f031ecf025cfdd8bd95a5fafe91c9d90af048a",
+          "title": "网易有道CEO周枫:AI从对话问答工具变成“生产力AI”",
+          "title_zh": "网易有道CEO周枫:AI从对话问答工具变成“生产力AI”",
+          "title_en": null,
+          "title_original": "网易有道CEO周枫:AI从对话问答工具变成“生产力AI”",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32852",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-11T15:00:16.121548Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "20f031ecf025cfdd8bd95a5fafe91c9d90af048a",
+          "title": "网易有道CEO周枫:AI从对话问答工具变成“生产力AI”",
+          "title_zh": "网易有道CEO周枫:AI从对话问答工具变成“生产力AI”",
+          "title_en": null,
+          "title_original": "网易有道CEO周枫:AI从对话问答工具变成“生产力AI”",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32852",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-11T15:00:16.121548Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7205,
+      "importance": 0.7205,
+      "importance_score": 0.7205,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.7384,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance"
+      ],
+      "earliest_at": "2026-12-11T15:00:16.121548Z",
+      "latest_at": "2026-12-11T15:00:16.121548Z",
+      "primary_item": {
+        "id": "20f031ecf025cfdd8bd95a5fafe91c9d90af048a",
+        "title": "网易有道CEO周枫:AI从对话问答工具变成“生产力AI”",
+        "title_zh": "网易有道CEO周枫:AI从对话问答工具变成“生产力AI”",
+        "title_en": null,
+        "title_original": "网易有道CEO周枫:AI从对话问答工具变成“生产力AI”",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/32852",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-12T12:04:21.426459Z"
+      }
+    },
+    {
+      "story_id": "story_c124c3f18c8c",
+      "title": "GPT-6.3 Astra 每项任务的成本约低 4 倍，但得分比 Claude Fable 5.2 低 1 分",
+      "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+      "primary_url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+      "source": "artificialanalysis.ai",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "c9712d4c6b4c0ad25f5697c969fc14f3730cd0f1",
+          "title": "GPT-6.3 Astra 每项任务的成本约低 4 倍，但得分比 Claude Fable 5.2 低 1 分",
+          "title_zh": "GPT-6.3 Astra 每项任务的成本约低 4 倍，但得分比 Claude Fable 5.2 低 1 分",
+          "title_en": null,
+          "title_original": "GPT-6.3 Astra 每项任务的成本约低 4 倍，但得分比 Claude Fable 5.2 低 1 分",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+          "source": "artificialanalysis.ai",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-11T23:19:27.533000Z"
+        },
+        {
+          "id": "ae7adcbe29a0309009d82513b9ce8ee2b686505e",
+          "title": "GPT-6.3 Astra 每项任务的成本约低 4 倍，但得分比 Claude Fable 5.2 低 1 分 / GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+          "title_zh": "GPT-6.3 Astra 每项任务的成本约低 4 倍，但得分比 Claude Fable 5.2 低 1 分",
+          "title_en": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+          "title_original": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-11T21:12:51Z"
+        },
+        {
+          "id": "3714d7264a4b124ab342ad5422922a2c17070c24",
+          "title": "GPT-6.3 Astra 落后 Claude Fable 5.2 1 个百分点，每项任务的成本降低约 4 倍 / GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+          "title_zh": "GPT-6.3 Astra 落后 Claude Fable 5.2 1 个百分点，每项任务的成本降低约 4 倍",
+          "title_en": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+          "title_original": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50859326",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-11T21:12:51Z"
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Hacker News · 24h最热",
+        "artificialanalysis.ai",
+        "hackernews"
+      ],
+      "items": [
+        {
+          "id": "c9712d4c6b4c0ad25f5697c969fc14f3730cd0f1",
+          "title": "GPT-6.3 Astra 每项任务的成本约低 4 倍，但得分比 Claude Fable 5.2 低 1 分",
+          "title_zh": "GPT-6.3 Astra 每项任务的成本约低 4 倍，但得分比 Claude Fable 5.2 低 1 分",
+          "title_en": null,
+          "title_original": "GPT-6.3 Astra 每项任务的成本约低 4 倍，但得分比 Claude Fable 5.2 低 1 分",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+          "source": "artificialanalysis.ai",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-11T23:19:27.533000Z"
+        },
+        {
+          "id": "ae7adcbe29a0309009d82513b9ce8ee2b686505e",
+          "title": "GPT-6.3 Astra 每项任务的成本约低 4 倍，但得分比 Claude Fable 5.2 低 1 分 / GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+          "title_zh": "GPT-6.3 Astra 每项任务的成本约低 4 倍，但得分比 Claude Fable 5.2 低 1 分",
+          "title_en": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+          "title_original": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-11T21:12:51Z"
+        },
+        {
+          "id": "3714d7264a4b124ab342ad5422922a2c17070c24",
+          "title": "GPT-6.3 Astra 落后 Claude Fable 5.2 1 个百分点，每项任务的成本降低约 4 倍 / GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+          "title_zh": "GPT-6.3 Astra 落后 Claude Fable 5.2 1 个百分点，每项任务的成本降低约 4 倍",
+          "title_en": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+          "title_original": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50859326",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-11T21:12:51Z"
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.5407,
+      "importance": 0.5407,
+      "importance_score": 0.5407,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.8327,
+        "story_heat": 0.5
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-11T21:12:51Z",
+      "latest_at": "2026-12-11T23:19:27.533000Z",
+      "primary_item": {
+        "id": "c9712d4c6b4c0ad25f5697c969fc14f3730cd0f1",
+        "title": "GPT-6.3 Astra 每项任务的成本约低 4 倍，但得分比 Claude Fable 5.2 低 1 分",
+        "title_zh": "GPT-6.3 Astra 每项任务的成本约低 4 倍，但得分比 Claude Fable 5.2 低 1 分",
+        "title_en": null,
+        "title_original": "GPT-6.3 Astra 每项任务的成本约低 4 倍，但得分比 Claude Fable 5.2 低 1 分",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+        "source": "artificialanalysis.ai",
+        "source_name": "Buzzing"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-12T12:04:21.426459Z"
+      }
+    },
+    {
+      "story_id": "story_047042213859",
+      "title": "超八成大企认清 AI 攻击威胁，却仅一成用先进 AI 搞防御",
+      "url": "https://www.aibase.com/news/32854",
+      "primary_url": "https://www.aibase.com/news/32854",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "de2bbcb925bc69b577e9f30787f89b190f438ad2",
+          "title": "超八成大企认清 AI 攻击威胁，却仅一成用先进 AI 搞防御",
+          "title_zh": "超八成大企认清 AI 攻击威胁，却仅一成用先进 AI 搞防御",
+          "title_en": null,
+          "title_original": "超八成大企认清 AI 攻击威胁，却仅一成用先进 AI 搞防御",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32854",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-11T15:00:16.121548Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "de2bbcb925bc69b577e9f30787f89b190f438ad2",
+          "title": "超八成大企认清 AI 攻击威胁，却仅一成用先进 AI 搞防御",
+          "title_zh": "超八成大企认清 AI 攻击威胁，却仅一成用先进 AI 搞防御",
+          "title_en": null,
+          "title_original": "超八成大企认清 AI 攻击威胁，却仅一成用先进 AI 搞防御",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32854",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-11T15:00:16.121548Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7205,
+      "importance": 0.7205,
+      "importance_score": 0.7205,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.7384,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance"
+      ],
+      "earliest_at": "2026-12-11T15:00:16.121548Z",
+      "latest_at": "2026-12-11T15:00:16.121548Z",
+      "primary_item": {
+        "id": "de2bbcb925bc69b577e9f30787f89b190f438ad2",
+        "title": "超八成大企认清 AI 攻击威胁，却仅一成用先进 AI 搞防御",
+        "title_zh": "超八成大企认清 AI 攻击威胁，却仅一成用先进 AI 搞防御",
+        "title_en": null,
+        "title_original": "超八成大企认清 AI 攻击威胁，却仅一成用先进 AI 搞防御",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/32854",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-12T12:04:21.426459Z"
+      }
+    },
+    {
+      "story_id": "story_f6a5484a3978",
+      "title": "大规模进化策略：超越强化学习的 LLM 微调",
+      "url": "https://arxiv.org/abs/2509.24372",
+      "primary_url": "https://arxiv.org/abs/2509.24372",
+      "source": "arxiv.org",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "cfa280b6af2aefc04a335d79ed77199724ef819c",
+          "title": "大规模进化策略：超越强化学习的 LLM 微调",
+          "title_zh": "大规模进化策略：超越强化学习的 LLM 微调",
+          "title_en": null,
+          "title_original": "大规模进化策略：超越强化学习的 LLM 微调",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://arxiv.org/abs/2509.24372",
+          "source": "arxiv.org",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-11T20:55:29.693000Z"
+        },
+        {
+          "id": "9a39bdfb48fb44d8ed224387267245d0edeafddd",
+          "title": "大规模进化策略：超越强化学习的 LLM 微调 / Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+          "title_zh": "大规模进化策略：超越强化学习的 LLM 微调",
+          "title_en": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+          "title_original": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://arxiv.org/abs/2509.24372",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-11T17:12:56Z"
+        },
+        {
+          "id": "3719a9bfd76f9a4a244ec04b7405e6c09f9e1d1d",
+          "title": "大规模进化策略：LLM微调超越强化学习 / Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+          "title_zh": "大规模进化策略：LLM微调超越强化学习",
+          "title_en": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+          "title_original": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50855968",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-11T17:12:56Z"
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Hacker News · 24h最热",
+        "arxiv.org",
+        "hackernews"
+      ],
+      "items": [
+        {
+          "id": "cfa280b6af2aefc04a335d79ed77199724ef819c",
+          "title": "大规模进化策略：超越强化学习的 LLM 微调",
+          "title_zh": "大规模进化策略：超越强化学习的 LLM 微调",
+          "title_en": null,
+          "title_original": "大规模进化策略：超越强化学习的 LLM 微调",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://arxiv.org/abs/2509.24372",
+          "source": "arxiv.org",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-11T20:55:29.693000Z"
+        },
+        {
+          "id": "9a39bdfb48fb44d8ed224387267245d0edeafddd",
+          "title": "大规模进化策略：超越强化学习的 LLM 微调 / Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+          "title_zh": "大规模进化策略：超越强化学习的 LLM 微调",
+          "title_en": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+          "title_original": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://arxiv.org/abs/2509.24372",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-11T17:12:56Z"
+        },
+        {
+          "id": "3719a9bfd76f9a4a244ec04b7405e6c09f9e1d1d",
+          "title": "大规模进化策略：LLM微调超越强化学习 / Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+          "title_zh": "大规模进化策略：LLM微调超越强化学习",
+          "title_en": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+          "title_original": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50855968",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-11T17:12:56Z"
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.5356,
+      "importance": 0.5356,
+      "importance_score": 0.5356,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.8043,
+        "story_heat": 0.5
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-11T17:12:56Z",
+      "latest_at": "2026-12-11T20:55:29.693000Z",
+      "primary_item": {
+        "id": "cfa280b6af2aefc04a335d79ed77199724ef819c",
+        "title": "大规模进化策略：超越强化学习的 LLM 微调",
+        "title_zh": "大规模进化策略：超越强化学习的 LLM 微调",
+        "title_en": null,
+        "title_original": "大规模进化策略：超越强化学习的 LLM 微调",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://arxiv.org/abs/2509.24372",
+        "source": "arxiv.org",
+        "source_name": "Buzzing"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-12T12:04:21.426459Z"
+      }
+    },
+    {
+      "story_id": "story_c44923154451",
+      "title": "显示 HN：RDUI – 反应扩散沙箱 (WebGPU) / Show HN: RDUI – Reaction Diffusion Sandbox (WebGPU)",
+      "url": "https://rdui.app",
+      "primary_url": "https://rdui.app",
+      "source": "Hacker News",
+      "source_name": "TechURLs",
+      "sources": [
+        {
+          "id": "3fcf73b7a396d10e464ad81a420107ef58d8ef7c",
+          "title": "显示 HN：RDUI – 反应扩散沙箱 (WebGPU) / Show HN: RDUI – Reaction Diffusion Sandbox (WebGPU)",
+          "title_zh": "显示 HN：RDUI – 反应扩散沙箱 (WebGPU)",
+          "title_en": "Show HN: RDUI – Reaction Diffusion Sandbox (WebGPU)",
+          "title_original": "Show HN: RDUI – Reaction Diffusion Sandbox (WebGPU)",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://rdui.app",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-12T03:38:42Z"
+        },
+        {
+          "id": "4ccf55cb14b1df8bde33e30389e9665480a007eb",
+          "title": "显示 HN：RDUI – 反应扩散沙箱 (WebGPU) / Show HN: RDUI – Reaction Diffusion Sandbox (WebGPU)",
+          "title_zh": "显示 HN：RDUI – 反应扩散沙箱 (WebGPU)",
+          "title_en": "Show HN: RDUI – Reaction Diffusion Sandbox (WebGPU)",
+          "title_original": "Show HN: RDUI – Reaction Diffusion Sandbox (WebGPU)",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50862399",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-12T03:38:42Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News",
+        "hackernews"
+      ],
+      "items": [
+        {
+          "id": "3fcf73b7a396d10e464ad81a420107ef58d8ef7c",
+          "title": "显示 HN：RDUI – 反应扩散沙箱 (WebGPU) / Show HN: RDUI – Reaction Diffusion Sandbox (WebGPU)",
+          "title_zh": "显示 HN：RDUI – 反应扩散沙箱 (WebGPU)",
+          "title_en": "Show HN: RDUI – Reaction Diffusion Sandbox (WebGPU)",
+          "title_original": "Show HN: RDUI – Reaction Diffusion Sandbox (WebGPU)",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://rdui.app",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-12T03:38:42Z"
+        },
+        {
+          "id": "4ccf55cb14b1df8bde33e30389e9665480a007eb",
+          "title": "显示 HN：RDUI – 反应扩散沙箱 (WebGPU) / Show HN: RDUI – Reaction Diffusion Sandbox (WebGPU)",
+          "title_zh": "显示 HN：RDUI – 反应扩散沙箱 (WebGPU)",
+          "title_en": "Show HN: RDUI – Reaction Diffusion Sandbox (WebGPU)",
+          "title_original": "Show HN: RDUI – Reaction Diffusion Sandbox (WebGPU)",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50862399",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-12T03:38:42Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5253,
+      "importance": 0.5253,
+      "importance_score": 0.5253,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.8863,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-12T03:38:42Z",
+      "latest_at": "2026-12-12T03:38:42Z",
+      "primary_item": {
+        "id": "3fcf73b7a396d10e464ad81a420107ef58d8ef7c",
+        "title": "显示 HN：RDUI – 反应扩散沙箱 (WebGPU) / Show HN: RDUI – Reaction Diffusion Sandbox (WebGPU)",
+        "title_zh": "显示 HN：RDUI – 反应扩散沙箱 (WebGPU)",
+        "title_en": "Show HN: RDUI – Reaction Diffusion Sandbox (WebGPU)",
+        "title_original": "Show HN: RDUI – Reaction Diffusion Sandbox (WebGPU)",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://rdui.app",
+        "source": "Hacker News",
+        "source_name": "TechURLs"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-12T12:04:21.426459Z"
+      }
+    },
+    {
+      "story_id": "story_733863de6977",
+      "title": "Ask HN: 学习 AI 的技术书籍？",
+      "url": "https://news.ycombinator.com/item?id=50854831",
+      "primary_url": "https://news.ycombinator.com/item?id=50854831",
+      "source": "news.ycombinator.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "359b90551f5c25c9a3c54a8434601470366ad7b5",
+          "title": "Ask HN: 学习 AI 的技术书籍？",
+          "title_zh": "Ask HN: 学习 AI 的技术书籍？",
+          "title_en": null,
+          "title_original": "Ask HN: 学习 AI 的技术书籍？",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50854831",
+          "source": "news.ycombinator.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-12T00:55:28.757000Z"
+        },
+        {
+          "id": "862760f9810fa0fbc17d1f130271c581ba2600cb",
+          "title": "Ask HN: 学习 AI 的技术书籍？ / Ask HN: Technical books for learning AI?",
+          "title_zh": "Ask HN: 学习 AI 的技术书籍？",
+          "title_en": "Ask HN: Technical books for learning AI?",
+          "title_original": "Ask HN: Technical books for learning AI?",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50854831",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-11T15:57:15Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "hackernews",
+        "news.ycombinator.com"
+      ],
+      "items": [
+        {
+          "id": "359b90551f5c25c9a3c54a8434601470366ad7b5",
+          "title": "Ask HN: 学习 AI 的技术书籍？",
+          "title_zh": "Ask HN: 学习 AI 的技术书籍？",
+          "title_en": null,
+          "title_original": "Ask HN: 学习 AI 的技术书籍？",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50854831",
+          "source": "news.ycombinator.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-12T00:55:28.757000Z"
+        },
+        {
+          "id": "862760f9810fa0fbc17d1f130271c581ba2600cb",
+          "title": "Ask HN: 学习 AI 的技术书籍？ / Ask HN: Technical books for learning AI?",
+          "title_zh": "Ask HN: 学习 AI 的技术书籍？",
+          "title_en": "Ask HN: Technical books for learning AI?",
+          "title_original": "Ask HN: Technical books for learning AI?",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50854831",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-11T15:57:15Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5192,
+      "importance": 0.5192,
+      "importance_score": 0.5192,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.8521,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-11T15:57:15Z",
+      "latest_at": "2026-12-12T00:55:28.757000Z",
+      "primary_item": {
+        "id": "359b90551f5c25c9a3c54a8434601470366ad7b5",
+        "title": "Ask HN: 学习 AI 的技术书籍？",
+        "title_zh": "Ask HN: 学习 AI 的技术书籍？",
+        "title_en": null,
+        "title_original": "Ask HN: 学习 AI 的技术书籍？",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://news.ycombinator.com/item?id=50854831",
+        "source": "news.ycombinator.com",
+        "source_name": "Buzzing"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-12T12:04:21.426459Z"
+      }
+    },
+    {
+      "story_id": "story_dbea8bedc4d6",
+      "title": "Show HN：AI时代：1700年以来人工智能的开放时间表 / Show HN: AI Era: an open timeline of artificial intelligence since 1700",
+      "url": "https://eraofai.org",
+      "primary_url": "https://eraofai.org",
+      "source": "Hacker News",
+      "source_name": "TechURLs",
+      "sources": [
+        {
+          "id": "499dff70e75075ee95f27d1328015ecacfc748c8",
+          "title": "Show HN：AI时代：1700年以来人工智能的开放时间表 / Show HN: AI Era: an open timeline of artificial intelligence since 1700",
+          "title_zh": "Show HN：AI时代：1700年以来人工智能的开放时间表",
+          "title_en": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
+          "title_original": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://eraofai.org",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-12T01:34:36Z"
+        },
+        {
+          "id": "48f6ac6b1571f4dbc030c847dbbc02f4cf145b2e",
+          "title": "Show HN：AI时代：1700年以来人工智能的开放时间表 / Show HN: AI Era: an open timeline of artificial intelligence since 1700",
+          "title_zh": "Show HN：AI时代：1700年以来人工智能的开放时间表",
+          "title_en": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
+          "title_original": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50861666",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-12T01:34:36Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News",
+        "hackernews"
+      ],
+      "items": [
+        {
+          "id": "499dff70e75075ee95f27d1328015ecacfc748c8",
+          "title": "Show HN：AI时代：1700年以来人工智能的开放时间表 / Show HN: AI Era: an open timeline of artificial intelligence since 1700",
+          "title_zh": "Show HN：AI时代：1700年以来人工智能的开放时间表",
+          "title_en": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
+          "title_original": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://eraofai.org",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-12T01:34:36Z"
+        },
+        {
+          "id": "48f6ac6b1571f4dbc030c847dbbc02f4cf145b2e",
+          "title": "Show HN：AI时代：1700年以来人工智能的开放时间表 / Show HN: AI Era: an open timeline of artificial intelligence since 1700",
+          "title_zh": "Show HN：AI时代：1700年以来人工智能的开放时间表",
+          "title_en": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
+          "title_original": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50861666",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-12T01:34:36Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5206,
+      "importance": 0.5206,
+      "importance_score": 0.5206,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.8602,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-12T01:34:36Z",
+      "latest_at": "2026-12-12T01:34:36Z",
+      "primary_item": {
+        "id": "499dff70e75075ee95f27d1328015ecacfc748c8",
+        "title": "Show HN：AI时代：1700年以来人工智能的开放时间表 / Show HN: AI Era: an open timeline of artificial intelligence since 1700",
+        "title_zh": "Show HN：AI时代：1700年以来人工智能的开放时间表",
+        "title_en": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
+        "title_original": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://eraofai.org",
+        "source": "Hacker News",
+        "source_name": "TechURLs"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-12T12:04:21.426459Z"
       }
     }
   ]
